@@ -1,0 +1,48 @@
+.cl-select-wrap {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+}
+
+.cl-select-wrap--full {
+  width: 100%;
+}
+
+.cl-select {
+  appearance: none;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  height: 36px;
+  padding: 0 32px 0 12px;
+  font-size: 13.5px;
+  color: var(--color-text);
+  cursor: pointer;
+  transition:
+    border-color var(--transition-fast),
+    box-shadow var(--transition-fast);
+  width: 100%;
+}
+
+.cl-select--lg {
+  height: 40px;
+  font-size: 14px;
+}
+
+.cl-select:hover {
+  border-color: var(--color-border-strong);
+}
+
+.cl-select:focus {
+  outline: none;
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px rgba(106, 90, 150, 0.14);
+}
+
+.cl-select-icon {
+  position: absolute;
+  right: 10px;
+  pointer-events: none;
+  color: var(--color-text-secondary);
+  display: inline-flex;
+}

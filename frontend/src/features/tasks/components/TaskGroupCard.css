@@ -1,0 +1,22 @@
+.cl-task-group__title {
+  font-size: 13.5px;
+  font-weight: 600;
+  color: var(--color-text);
+  margin-bottom: 10px;
+}
+
+.cl-task-group__title--overdue {
+  color: var(--color-danger-text);
+}
+
+.cl-task-group__list {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.cl-task-group__empty {
+  font-size: 13px;
+  color: var(--color-text-subtle);
+  padding: 6px 0;
+}

@@ -1,0 +1,78 @@
+.cl-table-card {
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+}
+
+.cl-table-scroll {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.cl-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 720px;
+}
+
+.cl-table th {
+  text-align: left;
+  padding: 13px 18px;
+  font-size: 12.5px;
+  font-weight: 500;
+  color: var(--color-text-muted);
+  border-bottom: 1px solid var(--color-border);
+  background-color: var(--color-surface);
+  white-space: nowrap;
+}
+
+.cl-table__sort-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  background: transparent;
+  border: none;
+  padding: 0;
+  font-size: inherit;
+  font-weight: inherit;
+  color: inherit;
+}
+
+.cl-table__sort-btn:hover {
+  color: var(--color-text);
+}
+
+.cl-table td {
+  padding: 14px 18px;
+  font-size: 13.5px;
+  color: var(--color-text-secondary);
+  border-bottom: 1px solid var(--color-border);
+  white-space: nowrap;
+}
+
+.cl-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.cl-table tbody tr {
+  cursor: pointer;
+  transition: background-color var(--transition-fast);
+}
+
+.cl-table tbody tr:hover {
+  background-color: var(--color-surface-hover);
+}
+
+.cl-table__primary-cell {
+  color: var(--color-text);
+  font-weight: 450;
+}
+
+.cl-table__company-cell {
+  color: var(--color-text);
+}
+
+.cl-table__date-cell {
+  font-variant-numeric: tabular-nums;
+}

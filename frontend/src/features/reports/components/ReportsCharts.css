@@ -1,0 +1,48 @@
+.cl-report-bars {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-top: 16px;
+}
+
+.cl-report-bar__row {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.cl-report-bar__meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 13px;
+}
+
+.cl-report-bar__label {
+  color: var(--color-text);
+  font-weight: 500;
+}
+
+.cl-report-bar__val {
+  color: var(--color-text-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.cl-report-bar__track {
+  height: 10px;
+  width: 100%;
+  background-color: var(--color-surface-subtle);
+  border-radius: var(--radius-full);
+  overflow: hidden;
+}
+
+.cl-report-bar__fill {
+  height: 100%;
+  border-radius: var(--radius-full);
+  background-color: var(--color-lavender);
+  transition: width var(--transition-base);
+}
+
+.cl-report-bar__fill--primary {
+  background-color: var(--color-primary);
+}

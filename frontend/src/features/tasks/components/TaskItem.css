@@ -1,0 +1,46 @@
+.cl-task-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 9px 6px;
+  margin: 0 -6px;
+  border-radius: var(--radius-md);
+  transition: background-color var(--transition-fast);
+}
+
+.cl-task-row:hover {
+  background-color: var(--color-surface-hover);
+}
+
+.cl-task-row__left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+  flex: 1;
+}
+
+.cl-task-row__title-btn {
+  background: transparent;
+  border: none;
+  padding: 0;
+  text-align: left;
+  font-size: 14px;
+  color: var(--color-text);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.cl-task-row__title-btn--done {
+  text-decoration: line-through;
+  color: var(--color-text-subtle);
+}
+
+.cl-task-row__due {
+  font-size: 12.5px;
+  color: var(--color-text-muted);
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}

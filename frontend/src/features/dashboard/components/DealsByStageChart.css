@@ -1,0 +1,87 @@
+.cl-stage-chart__title {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--color-text);
+  margin-bottom: 18px;
+}
+
+.cl-stage-chart__bars {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+  align-items: end;
+  height: 186px;
+  padding-top: 24px;
+}
+
+.cl-stage-chart__col {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  height: 100%;
+  gap: 10px;
+  background: transparent;
+  border: none;
+  padding: 0;
+  position: relative;
+}
+
+.cl-stage-chart__bar-wrap {
+  width: 100%;
+  flex: 1;
+  display: flex;
+  align-items: flex-end;
+  position: relative;
+}
+
+.cl-stage-chart__bar {
+  width: 100%;
+  border-radius: 6px;
+  background-color: var(--color-lavender);
+  transition:
+    height var(--transition-base),
+    background-color var(--transition-fast);
+  min-height: 18px;
+}
+
+.cl-stage-chart__col:hover .cl-stage-chart__bar {
+  background-color: var(--color-lavender-hover);
+}
+
+.cl-stage-chart__bar--won {
+  background-color: var(--color-primary);
+}
+
+.cl-stage-chart__col:hover .cl-stage-chart__bar--won {
+  background-color: var(--color-primary-hover);
+}
+
+.cl-stage-chart__tooltip {
+  position: absolute;
+  top: -26px;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: var(--color-text);
+  color: #ffffff;
+  font-size: 11px;
+  font-weight: 500;
+  padding: 3px 8px;
+  border-radius: var(--radius-sm);
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity var(--transition-fast);
+  font-variant-numeric: tabular-nums;
+}
+
+.cl-stage-chart__col:hover .cl-stage-chart__tooltip,
+.cl-stage-chart__col:focus-visible .cl-stage-chart__tooltip {
+  opacity: 1;
+}
+
+.cl-stage-chart__label {
+  font-size: 12px;
+  color: var(--color-text-muted);
+  white-space: nowrap;
+}

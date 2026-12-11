@@ -1,0 +1,44 @@
+.cl-toasts {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  z-index: 200;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  pointer-events: none;
+}
+
+.cl-toast {
+  pointer-events: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-width: 240px;
+  max-width: 360px;
+  padding: 11px 14px;
+  border-radius: var(--radius-md);
+  background-color: #18181b;
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 500;
+  box-shadow: var(--shadow-md);
+  animation: clScaleIn var(--transition-fast) ease-out;
+}
+
+.cl-toast--info {
+  background-color: #3f355c;
+}
+
+.cl-toast__close {
+  background: transparent;
+  border: none;
+  color: rgba(255, 255, 255, 0.72);
+  padding: 2px;
+  display: inline-flex;
+}
+
+.cl-toast__close:hover {
+  color: #ffffff;
+}

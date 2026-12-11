@@ -1,0 +1,61 @@
+.cl-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.cl-field__label {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--color-text-secondary);
+}
+
+.cl-field__input,
+.cl-field__textarea {
+  width: 100%;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: 0 12px;
+  font-size: 14px;
+  color: var(--color-text);
+  transition:
+    border-color var(--transition-fast),
+    box-shadow var(--transition-fast);
+}
+
+.cl-field__input {
+  height: 40px;
+}
+
+.cl-field__textarea {
+  padding: 10px 12px;
+  min-height: 82px;
+  resize: vertical;
+}
+
+.cl-field__input::placeholder,
+.cl-field__textarea::placeholder {
+  color: var(--color-text-subtle);
+}
+
+.cl-field__input:hover,
+.cl-field__textarea:hover {
+  border-color: var(--color-border-strong);
+}
+
+.cl-field__input:focus,
+.cl-field__textarea:focus {
+  outline: none;
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px rgba(106, 90, 150, 0.14);
+}
+
+.cl-field__input--error {
+  border-color: var(--color-danger-border);
+}
+
+.cl-field__error {
+  font-size: 12px;
+  color: var(--color-danger-text);
+}

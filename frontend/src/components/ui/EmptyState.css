@@ -1,0 +1,24 @@
+.cl-empty {
+  padding: 40px 24px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.cl-empty__title {
+  font-size: 14.5px;
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.cl-empty__desc {
+  font-size: 13px;
+  color: var(--color-text-muted);
+  max-width: 340px;
+}
+
+.cl-empty__action {
+  margin-top: 8px;
+}
